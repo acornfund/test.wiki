@@ -1,6 +1,6 @@
-# Acorn Scholarship Fund - Manual Test Plan
+# Oak Tree: Manual Test Plan
 
-**Application:** Mentor Management System
+**Application:** Oak Tree
 **Document Version:** 1.0.0
 **Last Updated:** September 20, 2026
 
