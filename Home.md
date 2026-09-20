@@ -25,7 +25,7 @@
 ### Purpose
 
 This document describes the manual test plan for the Acorn Scholarship Fund
-Mentor Management System. It is intended for a human tester executing tests
+Oak Tree System. It is intended for a human tester executing tests
 in a web browser. Each test case lists preconditions, steps, and expected
 results.
 
@@ -47,12 +47,6 @@ results.
 - Administrator functions (covered separately)
 - Automated (Selenium) tests, which are specified in `doc/test_specs`
 - Performance, load, and penetration testing
-
-### References
-
-- `doc/USER_MANUAL.md` - describes application features and workflows
-- `doc/test_specs/` - automated Selenium test specifications
-- `public/AGENT.md` - project guidelines and test account credentials
 
 ### Roles Under Test
 
